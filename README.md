@@ -10,20 +10,20 @@ Ut + UUx = VUxx
 
 PINN Approach
 The neural network learns the solution by enforcing:
-✔ Physics Constraint (PDE Loss)
+Physics Constraint (PDE Loss)
 Residual:
 R = Utt = c^2 * Uxx
  
 Loss = MSE(R)
 
-✔ Initial Condition
+Initial Condition
 At time 
 u(x,0) = sin(pi*x)
 
-✔ Boundary Conditions
+Boundary Conditions
 u(0,t) = 0     u(1,t) = 0
 
-✔ Total Loss Function
+Total Loss Function
 
 L=Loss+LIC +LBC
 
@@ -37,7 +37,6 @@ Network Architecture
 Results
 The trained model predicts the wave displacement at different time snapshots and produces smooth physically consistent solutions.
 A sample prediction is visualized at:
-
 t = 0.5
 
 Technologies Used
@@ -49,11 +48,11 @@ Technologies Used
 How To Run
 	1	Install dependencies:
 
-	pip install torch numpy matplotlib
+		pip install torch numpy matplotlib
 
 	2 Run the notebook:
 
-	burgers_equation_PINN.ipynb.ipynb
+		burgers_equation_PINN.ipynb.ipynb
 
 Learning Outcome
 This project helped me understand:
@@ -61,5 +60,6 @@ This project helped me understand:
 	•	Automatic differentiation using PyTorch
 	•	PDE-constrained neural network training
 	•	Scientific machine learning workflow
- Author
+ 
+Author
 	Maansi BR
